@@ -1,0 +1,4 @@
+app:
+  applicationId: e2caa929-5edf-4ef5-b3c2-f50df3ead27b
+  host: http://miniapi.seceng:5000
+  env: Development
